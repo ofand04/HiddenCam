@@ -33,7 +33,7 @@ Recording starts only after a user action while the app is in the foreground, wi
 - Playback decrypts only into the application's private cache and deletes the temporary file on exit. As with any app-private plaintext, process termination or power loss can interrupt cleanup; startup cleanup removes stale playback cache files.
 - Exporting a protected-folder file is an explicit user action through the Android document picker.
 - No microphone, location, contacts, or network permission is requested.
-
+- Duress Code to wipe the app.
 ## Screenshots
 
 <p align="center">
