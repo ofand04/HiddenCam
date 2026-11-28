@@ -510,6 +510,16 @@ public final class MainActivity extends Activity {
         locateCameras();
         beginScreen("HiddenCam", "Private camera recording and encrypted local storage.");
 
+        TextView githubLink = addText(content, "github:ofand04", 13, COLOR_MUTED, 14);
+        githubLink.setGravity(Gravity.CENTER);
+        githubLink.setPaintFlags(githubLink.getPaintFlags() | android.graphics.Paint.UNDERLINE_TEXT_FLAG);
+        githubLink.setOnClickListener(view -> {
+            try {
+                startActivity(new Intent(Intent.ACTION_VIEW,
+                        android.net.Uri.parse("https://github.com/ofand04")));
+            } catch (Exception ignored) { }
+        });
+
         addCard(content,
                 "Recording is visible. Android displays its camera privacy indicator and an ongoing notification while the camera is active. Start recording while HiddenCam is open; supported devices may continue recording after the screen locks.");
 
