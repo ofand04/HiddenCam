@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" alt="HiddenCam banner" width="100%">
+</p>
 # HiddenCam
 
 HiddenCam is an Android camera recorder with per-folder encrypted storage, private playback, calculator-based app authentication, and explicit recording controls.
