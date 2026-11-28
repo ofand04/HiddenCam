@@ -1,8 +1,6 @@
-# HiddenCam 1.2.0
+# HiddenCam
 
 HiddenCam is an Android camera recorder with per-folder encrypted storage, private playback, calculator-based app authentication, and explicit recording controls.
-
-## What changed in 1.2.0
 
 - The locked entry screen is a functional calculator, not a PIN-only keypad. It supports decimal arithmetic, parentheses, percentages, and the usual arithmetic operators.
 - Tap `=` to calculate. Long-press `=` to submit the current entry as the configured app PIN. A PIN can be configured as 4–12 digits; no default PIN is embedded.
@@ -23,9 +21,9 @@ gradle --no-daemon clean testDebugUnitTest :app:assembleDebug
 
 The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`. The release variant is unsigned until a release signing configuration is provided. There is no Gradle wrapper in this source tree.
 
-## Recording transparency and Android restrictions
+## Recording and Android restrictions
 
-Recording starts only after a user action while the app is in the foreground, with camera permission granted and a protected folder unlocked and selected. While the camera is active, Android's camera privacy indicator and the ongoing HiddenCam recording notification remain enabled. HiddenCam does not attempt to bypass Android's indicator or start camera use through a hidden background trigger. Android and device firmware can restrict camera service continuation under some conditions.
+Recording starts only after a user action while the app is in the foreground, with camera permission granted and a protected folder unlocked and selected. While the camera is active, Android's camera privacy indicator and the ongoing HiddenCam recording notification remain enabled.
 
 ## Storage and security
 
@@ -36,6 +34,13 @@ Recording starts only after a user action while the app is in the foreground, wi
 - Exporting a protected-folder file is an explicit user action through the Android document picker.
 - No microphone, location, contacts, or network permission is requested.
 
-## Limits
+## Screenshots
 
-The live preview and recording service use the camera sequentially: the preview releases the camera before recording starts, and is resumed after recording finalization when the user previously enabled it. Simultaneous preview and recording output is not implemented. The project should be built and exercised on the intended Android devices before distributing an APK.
+<p align="center">
+  <img src="screenshots/1.jpg" width="48%" alt="HiddenCam screenshot 1" />
+  <img src="screenshots/2.jpg" width="48%" alt="HiddenCam screenshot 2" />
+</p>
+<p align="center">
+  <img src="screenshots/3.jpg" width="48%" alt="HiddenCam screenshot 3" />
+  <img src="screenshots/4.jpg" width="48%" alt="HiddenCam screenshot 4" />
+</p>
